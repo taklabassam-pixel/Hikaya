@@ -5,7 +5,7 @@
  *
  * استخدام:
  *   assetUrl('/audio/static/bg_music.mp3')
- *   assetUrl(`/audio/stories/${storyId}/cover.png`)
+ *   assetUrl(`/audio/stories/${storyId}/cover.webp`)
  */
 export function assetUrl(path: string): string {
   if (!path) return '';

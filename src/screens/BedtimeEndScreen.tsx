@@ -93,7 +93,7 @@ export default function BedtimeEndScreen() {
           alignItems: 'center'
         }}>
           <img 
-            src={assetUrl('images/sleeping_moon.png')} // 👈 استخدام الدالة الموحدة لصورة البومة الساكنة
+            src={assetUrl('images/sleeping_moon.webp')} // 👈 استخدام الدالة الموحدة لصورة البومة الساكنة
             alt="البومة النائمة" 
             style={{
               width: '110px',

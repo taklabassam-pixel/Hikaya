@@ -157,7 +157,7 @@ export default function App() {
 
       } else if (dialogueState === 'WELCOME' && childName) {
         // تسلسل الترحيب: تشغيل صوت اسم الطفل أولاً، ثم صوت Which_story
-        const fileName = `اهلاَ_يا_${childName}.wav`;
+        const fileName = `اهلاَ_يا_${childName}.mp3`;
         const nameAudioPath = assetUrl(`/audio/ahlan_names/${fileName}`);
         const storyAudioPath = assetUrl(`/audio/static/which_story.mp3`);
 
@@ -192,7 +192,7 @@ export default function App() {
       } else if (dialogueState === 'CONFIRMED' && selectedStory) {
         // التسلسل عند التأكيد: صوت التأكيد -> عنوان القصة -> الانتقال للمشغل مباشرة
         const confirmAudioPath = assetUrl('/audio/static/confirm_story.mp3');
-        const titleAudioPath = assetUrl(`/audio/stories/${selectedStory.id}/title.wav`);
+        const titleAudioPath = assetUrl(`/audio/stories/${selectedStory.id}/title.mp3`);
 
         setIsAudioPlaying(true);
         
@@ -360,7 +360,7 @@ return (
             {/* البومة التفاعلية */}
             <div className="w-44 h-44 md:w-56 md:h-56 relative flex items-center justify-center">
               <OwlAvatar
-                imageSrc={assetUrl("/images/owl.png")} 
+                imageSrc={assetUrl("/images/owl.webp")} 
                 videoSrc={assetUrl("/videos/koko_welcome.mp4")}
                 isPlaying={isAudioPlaying}
                 isListening={isListening}
@@ -383,7 +383,7 @@ return (
                   >
                     <div className="w-24 h-24 md:w-28 md:h-28 rounded-2xl overflow-hidden bg-blue-950/50 border border-blue-400/30 flex items-center justify-center p-1">
                       <img
-                        src={assetUrl("/images/he.png")}
+                        src={assetUrl("/images/he.webp")}
                         alt="ولد"
                         className="w-full h-full object-contain group-hover:scale-110 transition duration-300"
                       />
@@ -397,7 +397,7 @@ return (
                   >
                     <div className="w-24 h-24 md:w-28 md:h-28 rounded-2xl overflow-hidden bg-pink-950/50 border border-pink-400/30 flex items-center justify-center p-1">
                       <img
-                        src={assetUrl("/images/she.png")}
+                        src={assetUrl("/images/she.webp")}
                         alt="بنت"
                         className="w-full h-full object-contain group-hover:scale-110 transition duration-300"
                       />

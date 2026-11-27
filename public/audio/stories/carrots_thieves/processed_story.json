@@ -1,6 +1,6 @@
 {
     "total_chunks": 29,
-    "coverImage": "/audio/stories/carrot_thieves/cover.png",
+    "coverImage": "/audio/stories/carrot_thieves/cover.webp",
     "chunks": [
         {
             "id": 1,
@@ -17,7 +17,7 @@
         {
             "id": 4,
             "text": "أَخَوَانِ مَعَ وَالِدَتِهِمَا فِي جُحْرٍ جَمِيلٍ وَصَغِيرْ",
-            "imageAsset": "/audio/stories/carrot_thieves/scene_4.png"
+            "imageAsset": "/audio/stories/carrot_thieves/scene_4.webp"
         },
         {
             "id": 5,
@@ -38,12 +38,12 @@
         {
             "id": 9,
             "text": "وَأَخَذَا يَجْرِيَانِ فِي الْحُقُولِ الْوَاسِعَةِ حَتَّى شَاهَدَا قَفَصًا صَغِيرًا تَنْبَعِثُ مِنْهُ الرَّائِحَةُ الشَّهِيَّهْ",
-            "imageAsset": "/audio/stories/carrot_thieves/scene_9.png"
+            "imageAsset": "/audio/stories/carrot_thieves/scene_9.webp"
         },
         {
             "id": 10,
             "text": "وَاقْتَرَبَا مِنْهُ لِيَجِدَا طَعَامَهُمَا الْمُفَضَّلَ وَهُوَ الْجَزَرْ",
-            "imageAsset": "/audio/stories/carrot_thieves/scene_10.png"
+            "imageAsset": "/audio/stories/carrot_thieves/scene_10.webp"
         },
         {
             "id": 11,
@@ -68,7 +68,7 @@
         {
             "id": 16,
             "text": "وَفِي الْمَسَاءِ عَادَتِ الْأُمُّ حَزِينَةً تَبْكِي",
-            "imageAsset": "/audio/stories/carrot_thieves/scene_16.png"
+            "imageAsset": "/audio/stories/carrot_thieves/scene_16.webp"
         },
         {
             "id": 17,
@@ -89,7 +89,7 @@
         {
             "id": 21,
             "text": "وَهُنَا شَعَرَ الْأَرْنَبُ وَالْأَرْنَبَةُ بِالذَّنْبِ لِأَنَّهُمَا سَرَقَا الْجَزَرْ",
-            "imageAsset": "/audio/stories/carrot_thieves/scene_21.png"
+            "imageAsset": "/audio/stories/carrot_thieves/scene_21.webp"
         },
         {
             "id": 22,
@@ -118,7 +118,7 @@
         {
             "id": 28,
             "text": "وَأَتَيَا بِثِمَارِ الْجَزَرِ لِوَالِدَتِهِمَا وَطَلَبَا مِنْهَا أَنْ تُسَامِحَهُمَا",
-            "imageAsset": "/audio/stories/carrot_thieves/scene_28.png"
+            "imageAsset": "/audio/stories/carrot_thieves/scene_28.webp"
         },
         {
             "id": 29,

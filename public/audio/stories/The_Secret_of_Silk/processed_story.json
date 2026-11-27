@@ -1,6 +1,6 @@
 {
     "total_chunks": 122,
-    "coverImage": "/audio/stories/The_Secret_of_Silk/cover.png",
+    "coverImage": "/audio/stories/The_Secret_of_Silk/cover.webp",
     "chunks": [
         {
             "id": 1,
@@ -25,7 +25,7 @@
         {
             "id": 6,
             "text": "وَكَانَتْ زَوْجَتُهُ تَصْبَغُ الْأَثْوَابَ الَّتِي يَنْسُجُهَا زَوْجُهَا بِأَجْمَلِ الْأَلْوَانِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_6.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_6.webp"
         },
         {
             "id": 7,
@@ -50,7 +50,7 @@
         {
             "id": 12,
             "text": "فَسَمِعَ صَوْتًا يَأْتِي مِنْ جِهَةِ الشَّجَرَةِ يَقُولُ: «هَلْ عَرَفَ النَّسَّاجُ سِرَّ الْحَرِيرِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_12.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_12.webp"
         },
         {
             "id": 13,
@@ -151,7 +151,7 @@
         {
             "id": 37,
             "text": "وَقَفَ النَّسَّاجُ يُرَاقِبُ الدِّيدَانَ مَرَّةً أُخْرَى",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_37.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_37.webp"
         },
         {
             "id": 38,
@@ -208,7 +208,7 @@
         {
             "id": 51,
             "text": "دُهِشَ النَّسَّاجُ لِأَنَّهُ رَأَى فَرَاشَةً بَيْضَاءَ تَخْرُجُ مِنَ الْكِيسِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_51.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_51.webp"
         },
         {
             "id": 52,
@@ -273,7 +273,7 @@
         {
             "id": 67,
             "text": "سَقَطَتْ مِنْهُ بَعْضُ الْأَكْيَاسِ الصَّغِيرَةِ فِي إِنَاءِ الْمَاءِ السَّاخِنِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_67.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_67.webp"
         },
         {
             "id": 68,
@@ -326,7 +326,7 @@
         {
             "id": 80,
             "text": "أَخَذَ النَّسَّاجُ الثَّوْبَ إِلَى السُّوقِ وَعَرَضَهُ لِلْبَيْعِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_80.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_80.webp"
         },
         {
             "id": 81,
@@ -363,7 +363,7 @@
         {
             "id": 89,
             "text": "وَقَفَ النَّسَّاجُ أَمَامَ الْمَلِكَةِ وَهُوَ يَرْتَجِفُ مِنَ الْخَوْفِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_89.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_89.webp"
         },
         {
             "id": 90,
@@ -456,7 +456,7 @@
         {
             "id": 112,
             "text": "حَمَلَ النَّسَّاجُ وَزَوْجَتُهُ الثَّوْبَ وَذَهَبَا بِهِ إِلَى قَصْرِ الْمَلِكَةِ",
-            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_112.png"
+            "imageAsset": "/audio/stories/The_Secret_of_Silk/scene_112.webp"
         },
         {
             "id": 113,

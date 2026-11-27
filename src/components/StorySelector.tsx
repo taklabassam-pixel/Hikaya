@@ -46,7 +46,7 @@ export const StorySelector: React.FC<StorySelectorProps> = ({
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                   onError={(e) => {
                     // صورة بديلة في حال تعذر تحميل الغلاف
-                    (e.target as HTMLImageElement).src = '/audio/static/default_cover.png';
+                    (e.target as HTMLImageElement).src = '/audio/static/default_cover.webp';
                   }}
                 />
                 

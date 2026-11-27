@@ -49,7 +49,7 @@ const StoryPlayer: React.FC<StoryPlayerProps> = ({
         text: story.title || "بداية القصة",
         startTime: 0,
         // 👈 استخدام الدالة الموحدة هنا
-        imageAsset: assetUrl(`audio/stories/${story.title?.replace(/\s+/g, '_') || 'story'}/cover.png`),
+        imageAsset: assetUrl(`audio/stories/${story.title?.replace(/\s+/g, '_') || 'story'}/cover.webp`),
       };
       return [introChunk, ...story.chunks];
     }

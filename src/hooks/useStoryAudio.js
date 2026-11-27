@@ -23,15 +23,15 @@ export const useStoryAudio = () => {
 
       // تحديد مسارات الملفات بناءً على التسلسل الجديد المعتمد
       const confirmAudioPath = '/audio/static/confirm_story.mp3';
-      const titleAudioPath = `/audio/stories/${storyId}/title.wav`;
+      const titleAudioPath = `/audio/stories/${storyId}/title.mp3`;
       
       const transitionFileName = childGender === 'female' ? 'transition_girl.mp3' : 'transition_boy.mp3';
       const transitionAudioPath = `/audio/static/${transitionFileName}`;
       
       const formattedChildName = childName ? childName.trim().replace(/\s+/g, '_') : 'default';
-      const nameAudioPath = `/audio/ahlan_names/اهلاَ_يا_${formattedChildName}.wav`;
+      const nameAudioPath = `/audio/ahlan_names/اهلاَ_يا_${formattedChildName}.mp3`;
       
-      const introP3Path = '/audio/static/intro_p3.wav';
+      const introP3Path = '/audio/static/intro_p3.mp3';
 
       // 2. بناء مصفوفة المسارات بالتسلسل الصحيح والجديد
       const audioUrls = [

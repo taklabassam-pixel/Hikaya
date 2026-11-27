@@ -4,7 +4,7 @@
         {
             "id": 1,
             "text": "العُصْفُورُ الصَّغِيرُ وَالسَّمَكَةُ الْفِضِّيَّةُ",
-            "imageAsset": "/audio/stories/bird_and_silver_fish/cover.png"
+            "imageAsset": "/audio/stories/bird_and_silver_fish/cover.webp"
         },
         {
             "id": 2,
@@ -21,7 +21,7 @@
         {
             "id": 5,
             "text": "فِي أَحَدِ الْأَيَّامِ",
-            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_1.png"
+            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_1.webp"
         },
         {
             "id": 6,
@@ -34,7 +34,7 @@
         {
             "id": 8,
             "text": "اقْتَرَبَ الْعُصْفُورُ مِنْ حَافَةِ الْمَاءِ وَسَأَلَهَا:",
-            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_4.png"
+            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_4.webp"
         },
         {
             "id": 9,
@@ -71,7 +71,7 @@
         {
             "id": 17,
             "text": "أَنْتِ تَسْتَطِيعِينَ السِّبَاحَةَ بِحُرِّيَّةٍ فِي أَعْمَاقِ الْبُحَيْرَةِ السَّاحِرَةِ",
-            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_2.png"
+            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_2.webp"
         },
         {
             "id": 18,
@@ -96,7 +96,7 @@
         {
             "id": 23,
             "text": "وَمُنْذُ ذَلِكَ الْيَوْمِ",
-            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_3.png"
+            "imageAsset": "/audio/stories/bird_and_silver_fish/scene_3.webp"
         },
         {
             "id": 24,

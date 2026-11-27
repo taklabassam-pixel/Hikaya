@@ -45,14 +45,14 @@ Object.entries(metaModules).forEach(([filePath, meta]) => {
     }
   }
 
-  // ✨ 3. التأكد من وجود المقطع التمهيدي (id: 0) وصورة scene_0.png في البداية تلقائياً
+  // ✨ 3. التأكد من وجود المقطع التمهيدي (id: 0) وصورة scene_0.webp في البداية تلقائياً
   const hasIntro = storyChunks.some((chunk: any) => chunk.id === 0 || chunk.id === '0');
   
   if (!hasIntro) {
     const introChunk: StoryChunk = {
       id: 0,
       text: meta.title || "بداية القصة",
-      imageAsset: assetUrl(`audio/stories/${storyFolderId}/scene_0.png`), // 👈 تمرير مسار صورة البداية عبر الدالة
+      imageAsset: assetUrl(`audio/stories/${storyFolderId}/scene_0.webp`), // 👈 تمرير مسار صورة البداية عبر الدالة
     };
     storyChunks = [introChunk, ...storyChunks];
   }
@@ -87,7 +87,7 @@ Object.entries(metaModules).forEach(([filePath, meta]) => {
     audioUrl: assetUrl(`audio/stories/${storyFolderId}/full_story.mp3`),
     fullStoryAudio: assetUrl(`audio/stories/${storyFolderId}/full_story.mp3`),
     bgMusicUrl: assetUrl('audio/static/bg_music.mp3'),
-    coverImage: assetUrl(`audio/stories/${storyFolderId}/cover.png`),
+    coverImage: assetUrl(`audio/stories/${storyFolderId}/cover.webp`),
     duration: totalDuration,
     chunks: storyChunks,
   };
